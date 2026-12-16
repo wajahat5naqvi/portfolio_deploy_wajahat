@@ -1,5 +1,5 @@
 import { profile } from '../data/content.js'
-import { GithubIcon, LinkedinIcon } from './Icons.jsx'
+import { LinkedinIcon } from './Icons.jsx'
 import { containerClass } from './Section.jsx'
 
 export default function Footer() {
@@ -10,9 +10,6 @@ export default function Footer() {
           © {new Date().getFullYear()} {profile.name}. Built with React, Vite &amp; Tailwind CSS.
         </p>
         <div className="flex items-center gap-4">
-          <a href={profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" className="transition hover:text-cyan-400">
-            <GithubIcon size={20} />
-          </a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" className="transition hover:text-cyan-400">
             <LinkedinIcon size={20} />
           </a>

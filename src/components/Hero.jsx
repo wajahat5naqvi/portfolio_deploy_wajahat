@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { Download, MapPin, ArrowDown, Sparkles } from 'lucide-react'
 import { profile, projects } from '../data/content.js'
-import { GithubIcon, LinkedinIcon } from './Icons.jsx'
+import { LinkedinIcon } from './Icons.jsx'
 import { containerClass } from './Section.jsx'
 
 const chips = ['Python', 'FastAPI', 'Django', 'React.js', 'LLMs', 'RAG', 'ComfyUI', 'Linux']
@@ -58,15 +58,6 @@ export default function Hero() {
               Contact Me
             </a>
             <div className="flex items-center gap-1 text-slate-300">
-              <a
-                href={profile.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub profile"
-                className="rounded-lg p-3 transition hover:text-cyan-400"
-              >
-                <GithubIcon size={24} />
-              </a>
               <a
                 href={profile.linkedin}
                 target="_blank"

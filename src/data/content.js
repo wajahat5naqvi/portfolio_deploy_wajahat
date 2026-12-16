@@ -1,5 +1,4 @@
 // All editable site content lives here, taken from resume_syed_wajahat.pdf.
-// GitHub and LinkedIn are not in the resume, so those two links are still TODO placeholders.
 
 export const profile = {
   name: 'Syed Wajahat Naqvi',
@@ -20,9 +19,7 @@ export const profile = {
     'Skilled in setting up and managing GPU-accelerated AI servers (NVIDIA RTX 3090/5090), integrating and deploying AI models (including Ollama and RAG pipelines), preparing training datasets, and building end-to-end AI content generation pipelines.',
     'Proficient in Python, Django, FastAPI, React.js, and Next.js, with a strong focus on delivering scalable, production-ready AI and web solutions.',
   ],
-  // TODO: replace with real profile links (not in the resume)
-  github: 'https://github.com/your-username',
-  linkedin: 'https://www.linkedin.com/in/your-username',
+  linkedin: 'https://www.linkedin.com/in/syed-wajahat-naqvi-7601b6286/',
   cv: '/Syed_Wajahat_Naqvi_CV.pdf',
 }
 

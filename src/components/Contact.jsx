@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Send, Mail, MapPin, Phone } from 'lucide-react'
 import Section from './Section.jsx'
 import { profile } from '../data/content.js'
-import { GithubIcon, LinkedinIcon } from './Icons.jsx'
+import { LinkedinIcon } from './Icons.jsx'
 
 // Set VITE_FORMSPREE_ID (e.g. "xabcdefg") in Vercel env vars to send via Formspree.
 // Without it, the form falls back to opening the visitor's email client.
@@ -95,15 +95,6 @@ export default function Contact() {
             <MapPin size={18} className="text-cyan-400" /> {profile.location}
           </p>
           <div className="flex gap-4 pt-2">
-            <a
-              href={profile.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub profile"
-              className="hover:text-cyan-400"
-            >
-              <GithubIcon size={26} />
-            </a>
             <a
               href={profile.linkedin}
               target="_blank"
