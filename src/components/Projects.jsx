@@ -12,7 +12,7 @@ export default function Projects() {
       subtitle="A selection of AI and full-stack systems I've built."
     >
       <div className="grid gap-8 md:grid-cols-2 xl:grid-cols-3">
-        {projects.map((p, i) => (
+        {projects.map((p) => (
           <article
             key={p.title}
             className="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#0f1630] transition hover:-translate-y-1 hover:border-cyan-400/50 hover:shadow-xl hover:shadow-cyan-500/10"
@@ -22,13 +22,10 @@ export default function Projects() {
                 src={p.image}
                 alt={`${p.title} illustration`}
                 loading="lazy"
-                width="800"
-                height="450"
-                className="aspect-video w-full object-cover transition duration-500 group-hover:scale-105"
+                width="1024"
+                height="1024"
+                className="aspect-square w-full object-cover transition duration-500 group-hover:scale-105"
               />
-              <span className="absolute left-4 top-4 rounded-full bg-black/50 px-3 py-1 text-xs font-semibold text-white backdrop-blur">
-                0{i + 1}
-              </span>
             </div>
             <div className="flex flex-1 flex-col p-6">
               <h3 className="text-xl font-semibold text-white">{p.title}</h3>

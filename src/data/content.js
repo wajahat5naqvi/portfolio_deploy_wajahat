@@ -94,7 +94,7 @@ export const projects = [
   },
   {
     title: 'AI Image & Video Generation Pipeline',
-    image: '/projects/image-video-pipeline.jpg',
+    image: '/projects/image-video-pipeline.webp',
     points: [
       'Built end-to-end ComfyUI workflows to generate images and videos from text prompts, with GPU optimizations for faster inference.',
     ],
@@ -103,7 +103,7 @@ export const projects = [
   },
   {
     title: 'Law Firm Management System',
-    image: '/projects/law-firm-system.jpg',
+    image: '/projects/law-firm-system.webp',
     points: [
       'Built and integrated RESTful APIs for case management, client records, appointments, and legal document management.',
       'Designed responsive, user-friendly interfaces for advocates, clients, and administrators.',
